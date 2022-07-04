@@ -1,6 +1,4 @@
-# Iris and the DCS-AH-64D-Profile
-
-## Iris 
+# Iris 
 [Iris Screen Exporter](https://github.com/HeliosVirtualCockpit/Iris-Screen-Exporter/releases/latest) is used in this project in combination with the Viewport features of the Helios Profile Editor in order to work around the problem that DCS can't turn on/off viewport exporting dynamically, and therefore you would have two viewports inhabiting the same place on your screen when using multi-cockpit profiles.
 
 1. Helios Profile Editor is used to place the viewport exporting to where you want them on your monitor (I use a virtual screen so I don't see them).
